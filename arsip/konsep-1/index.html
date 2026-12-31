@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#6db7d6">
+  <link rel="icon" href="data:,">
+  <title>Prototipe game bus</title>
+  <link rel="stylesheet" href="./src/ui/gaya.css">
+</head>
+<body>
+  <canvas id="kanvas"></canvas>
+
+  <div id="hud" hidden>
+    <section class="papan uang">
+      <div class="label">Uang hari ini</div>
+      <div class="angka" id="uang">Rp 0</div>
+      <div class="lajur"><i id="uangIsi"></i></div>
+      <div class="kecil" id="setoran"></div>
+    </section>
+
+    <section class="papan trayek">
+      <div class="tujuan"><b id="tujuanNama"></b><span id="tujuanJarak"></span></div>
+      <div class="garis" id="garis"><i id="titikBus"></i></div>
+    </section>
+
+    <section class="papan waktu">
+      <div class="label">Sisa waktu</div>
+      <div class="angka" id="waktu">0:00</div>
+      <button id="tombolJeda" type="button">Jeda</button>
+    </section>
+
+    <section class="papan dasbor">
+      <div class="laju">
+        <div class="angka" id="laju">0</div>
+        <div class="kecil">km/jam</div>
+      </div>
+      <div class="pedal" aria-hidden="true">
+        <span class="p-rem"><i id="pedalRem"></i></span>
+        <span class="p-gas"><i id="pedalGas"></i></span>
+      </div>
+      <svg id="cawan" viewBox="-50 -50 100 100" role="img" aria-label="Goyangan penumpang">
+        <circle class="luar" r="47"/>
+        <circle class="aman" r="24"/>
+        <path class="silang" d="M-47 0H47M0-47V47"/>
+        <circle id="gundu" r="9"/>
+      </svg>
+      <div class="nyaman">
+        <div class="angka" id="nyaman">–</div>
+        <div class="kecil">nyaman · <span id="isiBus">0</span> orang</div>
+      </div>
+    </section>
+
+    <div id="pintu" hidden><span id="pintuTeks"></span><div class="lajur"><i id="pintuIsi"></i></div></div>
+    <div id="pesan" role="status"></div>
+  </div>
+
+  <div id="sentuh" hidden>
+    <div class="kelompok kiri">
+      <button type="button" data-aksi="kiri" aria-label="Belok kiri"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+      <button type="button" data-aksi="kanan" aria-label="Belok kanan"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+    </div>
+    <div class="kelompok kanan">
+      <button type="button" data-aksi="rem" class="rem">REM</button>
+      <button type="button" data-aksi="gas" class="gas">GAS</button>
+    </div>
+  </div>
+
+  <div id="fps"></div>
+
+  <div id="tirai">
+    <div class="kartu" role="dialog" aria-modal="true" aria-labelledby="kartuJudul">
+      <h1 id="kartuJudul">Memuat…</h1>
+      <div id="kartuIsi"></div>
+      <button id="kartuTombol" type="button" hidden></button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

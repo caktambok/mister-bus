@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#4d6178">
+  <link rel="icon" href="data:,">
+  <title>Prototipe game bus</title>
+  <link rel="stylesheet" href="./src/ui/gaya.css">
+</head>
+<body>
+  <canvas id="kanvas"></canvas>
+
+  <div id="hud" hidden>
+    <div id="laju"><b id="angkaLaju">0</b><span>km/jam</span><i id="gigi">1</i></div>
+    <div id="bensin"><span>Bensin</span><i><b id="bensinIsi"></b></i></div>
+    <button type="button" id="ajak" hidden></button>
+    <div id="alat">
+      <button type="button" data-tekan="kamera">Kamera <kbd>C</kbd></button>
+      <button type="button" data-tekan="waktu"><span id="namaWaktu">16.42</span> <kbd>T</kbd></button>
+      <button type="button" data-tekan="cuaca"><span id="namaCuaca">hujan</span> <kbd>N</kbd></button>
+      <button type="button" data-tekan="kembali">Ke jalan <kbd>R</kbd></button>
+      <button type="button" data-tekan="jeda">Jeda <kbd>Esc</kbd></button>
+    </div>
+    <canvas id="peta" width="340" height="440" role="button" aria-label="Peta, tekan untuk memperbesar"></canvas>
+    <div id="setoranHud">
+      <div class="baris"><b id="uang">Rp 0</b><span><b id="isiBus">0</b> penumpang</span></div>
+      <div id="setorHud"></div>
+      <div id="saingan">Si Merah <b id="uangSaingan">Rp 0</b></div>
+      <div id="tujuan"></div>
+    </div>
+    <div id="kata" role="status"><b id="kataSiapa"></b><span id="kataTeks"></span></div>
+    <div id="label"></div>
+    <div id="tempat"></div>
+  </div>
+
+  <div id="sentuh" hidden>
+    <div class="kelompok kiri">
+      <button type="button" data-aksi="kiri" aria-label="Belok kiri"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+      <button type="button" data-aksi="kanan" aria-label="Belok kanan"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+    </div>
+    <div class="kelompok kanan">
+      <button type="button" data-aksi="klakson" class="kecil">TIN</button>
+      <button type="button" data-aksi="rem">REM</button>
+      <button type="button" data-aksi="gas">GAS</button>
+    </div>
+  </div>
+
+  <div id="fps"></div>
+
+  <section id="pangkalan" hidden aria-label="Pangkalan">
+    <header><h2>Pangkalan</h2><div id="pUang"></div></header>
+    <p id="pJuragan"></p>
+    <nav id="pTab"></nav>
+    <div id="pIsi"></div>
+    <button type="button" id="pKeluar">Narik lagi</button>
+  </section>
+  <div id="tirai">
+    <div class="kartu" role="dialog" aria-modal="true" aria-labelledby="judul">
+      <h1 id="judul">Menyiapkan jalanan…</h1>
+      <div id="isi"><div class="muat"><i id="muat"></i></div></div>
+      <button id="tombol" type="button" hidden></button>
+      <p class="sumber">Kerangka jalan: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">kontributor OpenStreetMap</a>. Nama jalan dan toko karangan.</p>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
