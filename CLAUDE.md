@@ -10,6 +10,7 @@ Bila user mengetik **"end this session"**, kerjakan semuanya, lalu lapor singkat
 4. **`upcoming.md`:** buang yang sudah selesai, tambahkan yang baru dan yang belum diperiksa.
 5. **`selesai.md`:** tambahkan yang selesai di sesi ini beserta penilaian user.
 6. Cocokkan juga "Posisi sekarang" di berkas ini.
+7. **Kirim ke GitHub:** periksa dulu tidak ada data pribadi atau kunci, lalu commit dan push ke `main` tanpa bertanya lagi (izin tetap dari user, 1 Jan 2027, hanya untuk perintah ini). Jangan force push; bila ditolak, lapor.
 
 ## Baca dulu
 - `upcoming.md` - yang berikutnya; `selesai.md` - yang sudah jadi
@@ -25,7 +26,7 @@ Bila user mengetik **"end this session"**, kerjakan semuanya, lalu lapor singkat
 - **Perluasan kota selesai dibuat: barat, selatan, dan seberang rel; dua perlintasan kereta; 9 tempat baru; pom bensin; peta kecil yang mengikuti bus.** Sesudahnya: kamera dari atas, dan penumpang di kanan jalan menyeberang.
 - **User: "cukup sampai di situ dulu". BERHENTI: jangan mulai pekerjaan baru tanpa diminta.**
 - Berikutnya kalau user setuju: Langkah E (pekerjaan lain). Sebelum rilis masih ada Tahap 5-7 di `PIPELINE.md`: nama game, HP asli, tempat rilis.
-- Repo: https://github.com/caktambok/mister-bus (publik, cabang `main`). Commit memakai alamat noreply GitHub user (diatur di repo ini), bukan email asli. Commit atau push hanya bila user meminta. Riwayat dan hasil ukur ada di `CATATAN.md`.
+- Repo: https://github.com/caktambok/mister-bus (publik, cabang `main`). Commit memakai alamat noreply GitHub user (diatur di repo ini), bukan email asli. Commit atau push hanya bila user meminta, atau sebagai bagian dari "end this session". Riwayat dan hasil ukur ada di `CATATAN.md`.
 
 ## Keputusan user
 - Tampilan 3D dengan Three.js.
