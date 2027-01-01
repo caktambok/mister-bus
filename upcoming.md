@@ -9,6 +9,7 @@ User berkata "cukup sampai di situ dulu". Jangan mulai butir mana pun tanpa dimi
 3. Langkah E: pekerjaan lain di luar narik penumpang.
 
 ## Belum diperiksa
+- Tinjauan agen terpisah untuk kamera atas dan penumpang yang menyeberang.
 - HP asli: FPS, memori, dan tombol sentuh dengan jari sungguhan.
 - Safari dan Firefox.
 - Bunyi lonceng palang (baru diperiksa dari kode).

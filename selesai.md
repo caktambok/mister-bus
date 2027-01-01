@@ -14,3 +14,4 @@ Diperbarui 1 Jan 2027. Rincian dan hasil ukur ada di `CATATAN.md`; rencana ada d
 | 31 Des 2026 | Kamera dari atas (tombol C) | belum dinilai |
 | 31 Des 2026 | Penumpang di kanan jalan menyeberang ke kiri | belum dinilai |
 | 1 Jan 2027 | Kode masuk GitHub: `caktambok/mister-bus` | - |
+| 1 Jan 2027 | Aturan "end this session" dan rangkuman sesi pertama (`sesi/2027-01-01.md`) | diminta user |

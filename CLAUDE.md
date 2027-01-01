@@ -13,7 +13,7 @@ Bila user mengetik **"end this session"**, kerjakan semuanya, lalu lapor singkat
 7. **Kirim ke GitHub:** periksa dulu tidak ada data pribadi atau kunci, lalu commit dan push ke `main` tanpa bertanya lagi (izin tetap dari user, 1 Jan 2027, hanya untuk perintah ini). Jangan force push; bila ditolak, lapor.
 
 ## Baca dulu
-- `upcoming.md` - yang berikutnya; `selesai.md` - yang sudah jadi
+- `upcoming.md` - yang berikutnya; `selesai.md` - yang sudah jadi; `sesi/` - rangkuman sesi, baca yang terbaru
 - `KONSEP.md` - desain yang disetujui user
 - `PIPELINE.md` - aturan tetap, tahap kerja, dan syarat selesai
 

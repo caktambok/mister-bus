@@ -3,7 +3,7 @@
 Draf 1, 30 Desember 2026. Dokumen ini adalah perintah kerja untuk AI (Claude Code atau agen sejenis).
 Dasarnya riset 30 Nov - 30 Des 2026; sumber dan batasnya ada di bagian 8.
 
-Penanda: **[R]** = didukung temuan riset. **[U]** = usulan perancang pipeline, belum ada buktinya, boleh diubah.
+Penanda: **[R]** = didukung temuan riset. **[U]** = usulan perancang pipeline, belum ada buktinya, boleh diubah. **[P]** = pelajaran dari pengerjaan proyek ini.
 
 ---
 
@@ -42,6 +42,9 @@ Penanda: **[R]** = didukung temuan riset. **[U]** = usulan perancang pipeline, b
 9. **Preview lewat pane bawaan aplikasi**, bukan Chrome milik user. Pakai `--no-open` bila alat biasa membuka browser sendiri.
 10. **Minta izin dulu** sebelum memasang paket, mengunduh browser untuk tes, membuat akun, atau memublikasikan apa pun.
 11. **Lapor apa adanya.** Tes gagal ditulis gagal. Yang belum dites ditulis belum dites.
+12. **Simpanan user dijaga.** Sebelum menguji di pane, salin isi localStorage; sesudahnya kembalikan persis dan periksa. **[P]**
+13. **Repo ini publik.** Periksa data pribadi dan kunci sebelum setiap push. **[P]**
+14. **Sesi ditutup dengan "end this session".** Langkahnya ada di `CLAUDE.md`. **[P]**
 
 ## 4. Pilihan teknologi
 
@@ -90,6 +93,9 @@ BERHENTI                  BERHENTI                      |__| ulang per mekanik  
 3. Jalankan seluruh tes. Kalau ada yang rusak, perbaiki sebelum lanjut.
 4. Bandingkan hasil bot sebelum dan sesudah (tingkat menang, lama ronde), lalu laporkan perubahannya.
 5. Perbarui `CLAUDE.md` dan `CATATAN.md`.
+6. Buktikan tes baru gagal bila perbaikannya dicabut. Satu tes perlintasan pernah lulus tanpa menguji apa pun. **[P]**
+7. Kalau tes gagal, periksa jejaknya dulu: kadang yang salah supir otomatisnya, kadang jejak itu menunjukkan cacat lain. **[P]**
+8. Untuk langkah besar, langsung lakukan Tahap 6 pada bagian itu; jangan ditumpuk sampai akhir. Di perluasan kota cara ini menemukan 14 cacat yang lolos dari tes. **[P]**
 
 **Selesai bila:** semua mekanik versi 1 masuk dan tes lulus. Siapkan waktu untuk merombak: satu pembuat merombak sebagian besar hasil hari pertamanya di hari kedua. **[R]**
 
@@ -117,6 +123,9 @@ mister-bus/
   CLAUDE.md        ingatan kerja AI: peta kode, angka penting, perintah
   CATATAN.md       log: apa yang berubah, hasil tes, keputusan user
   LISENSI.md       asal dan lisensi aset
+  upcoming.md      yang akan dikerjakan dan yang belum diperiksa
+  selesai.md       yang sudah jadi dan penilaian user
+  sesi/            rangkuman tiap sesi
   game/
     package.json   Three.js dan Vite
     index.html
